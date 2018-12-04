@@ -2,14 +2,14 @@
 
 ## Installation
 
-- [Setup & Options](https://github.com/buttflattery/yii2-formwizard/wiki/1.-Setup-&-Options)
-- [About Bootstrap Version](https://github.com/buttflattery/yii2-formwizard/wiki/About-Bootstrap-Version-Usage)
+- [**Setup & Options**](https://github.com/buttflattery/yii2-formwizard/wiki/1.-Setup-&-Options)
+- [**About Bootstrap Version**](https://github.com/buttflattery/yii2-formwizard/wiki/About-Bootstrap-Version-Usage)
 
 ## Usage
 
 - [Get Running with Minimal Options](https://github.com/buttflattery/yii2-formwizard/wiki/2.-Minimal-Options)
 - [Customizing Form Fields](https://github.com/buttflattery/yii2-formwizard/wiki/3.-Customizing-form-fields)
-- [Custom Field Order]()
+- [Custom Field Order](https://github.com/buttflattery/yii2-formwizard/wiki/Custom-Field-Order)
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/4.-Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/5.-Multiple-models-in-a-single-step)
 - [Disable ActiveForm Validation](https://github.com/buttflattery/yii2-formwizard/wiki/6.-Disable-ActiveForm-Validation)
