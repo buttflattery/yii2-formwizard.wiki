@@ -7,14 +7,17 @@
 
 ## Usage
 
+### Basic
 - [Get Running with Minimal Options](https://github.com/buttflattery/yii2-formwizard/wiki/2.-Minimal-Options)
+- [Disable ActiveForm Validation](https://github.com/buttflattery/yii2-formwizard/wiki/6.-Disable-ActiveForm-Validation)
+- [Enable Ajax Validation](https://github.com/buttflattery/yii2-formwizard/wiki/7.-Enable-Ajax-Validation)
+- [Add Custom Buttons](https://github.com/buttflattery/yii2-formwizard/wiki/8.-Add-Custom-Buttons)
+
+### Advanced
 - [Customizing Form Fields](https://github.com/buttflattery/yii2-formwizard/wiki/3.-Customizing-form-fields)
 - [Custom Field Order](https://github.com/buttflattery/yii2-formwizard/wiki/Custom-Field-Order)
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/4.-Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/5.-Multiple-models-in-a-single-step)
-- [Disable ActiveForm Validation](https://github.com/buttflattery/yii2-formwizard/wiki/6.-Disable-ActiveForm-Validation)
-- [Enable Ajax Validation](https://github.com/buttflattery/yii2-formwizard/wiki/7.-Enable-Ajax-Validation)
-- [Add Custom Buttons](https://github.com/buttflattery/yii2-formwizard/wiki/8.-Add-Custom-Buttons)
 
 ## Theming
 
