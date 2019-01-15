@@ -1,4 +1,5 @@
-//View code
+Enable the Ajax validation by using the `'enableAjaxValidation'=>true,` for the `formOptions`
+
 ```
 use buttflatteryormwizard\FormWizard;
 echo FormWizard::widget([
