@@ -1,7 +1,7 @@
-//View code
+You can add the custom buttons to your form wizard if you like. you have to collect all the buttons inside an array and pass it to the `toolbarExtraButtons` option wrapping inside the `new \yii\web\JsExpression()` call. See below how to add a single button to your formwizard.
 
 ```
-use buttflatteryormwizard\FormWizard;
+use buttflattery\formwizard\FormWizard;
 $js = <<< JS
     var mybutton = $( '<button id="new"></button>' ).text( 'New Button' )
     .addClass( 'btn btn-warning' ).on("click",function(e){
