@@ -1,3 +1,5 @@
+![](https://i.imgur.com/y67UhUC.png)
+
 ```
 //View code
 use buttflatteryormwizard\FormWizard;
