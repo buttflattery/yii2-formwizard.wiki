@@ -3,7 +3,7 @@
 //View code
 
 ```
-use buttflatteryormwizard\FormWizard;
+use buttflattery\formwizard\FormWizard;
 
 echo FormWizard::widget([
     'theme' => FormWizard::THEME_MATERIAL_V,
