@@ -1,19 +1,15 @@
 
 - Icons
-
   - `FormWizard::ICON_NEXT` defaults to `'<i class="formwizard-arrow-right-alt1-ico"></i>'`.
   - `FormWizard::ICON_PREV` defaults to `'<i class="formwizard-arrow-left-alt1-ico"></i>'`.
   - `FormWizard::ICON_FINISH` defaults to `'<i class="formwizard-check-alt-ico"></i>'`.
   - `FormWizard::ICON_ADD` defaults to `'<i class="formwizard-plus-ico"></i>'`.
 
-- STEP TYPES
-
+- Step Types
   - `FormWizard::STEP_TYPE_DEFAULT` defaults to `'default'`.
-
   - `FormWizard::STEP_TYPE_TABULAR` default to `'tabular'`.
 
-- THEMES
-
+- Themes
   - `FormWizard::THEME_DEFAULT` defaults to `'default'`.
   - `FormWizard::THEME_DOTS` defaults to `'dots'`.
   - `FormWizard::THEME_ARROWS` defaults to `'arrows'`.
