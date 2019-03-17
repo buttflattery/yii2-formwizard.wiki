@@ -18,6 +18,7 @@
 - [Custom Field Order](https://github.com/buttflattery/yii2-formwizard/wiki/Custom-Field-Order)
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/4.-Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/5.-Multiple-models-in-a-single-step)
+- [Tabular Steps]()
 
 ## Theming
 
