@@ -12,13 +12,14 @@
 - [Disable ActiveForm Validation](https://github.com/buttflattery/yii2-formwizard/wiki/6.-Disable-ActiveForm-Validation)
 - [Enable Ajax Validation](https://github.com/buttflattery/yii2-formwizard/wiki/7.-Enable-Ajax-Validation)
 - [Add Custom Buttons](https://github.com/buttflattery/yii2-formwizard/wiki/8.-Add-Custom-Buttons)
+- [Widget Constants]()
 
 ### Advanced
 - [Customizing Form Fields](https://github.com/buttflattery/yii2-formwizard/wiki/3.-Customizing-form-fields)
 - [Custom Field Order](https://github.com/buttflattery/yii2-formwizard/wiki/Custom-Field-Order)
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/4.-Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/5.-Multiple-models-in-a-single-step)
-- [Tabular Steps]()
+- [Tabular Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-(New-Feature))
 
 ## Theming
 
