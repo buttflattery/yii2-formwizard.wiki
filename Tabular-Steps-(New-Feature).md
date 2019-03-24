@@ -135,7 +135,7 @@ echo FormWizard::widget([
 ]);
 ```
 
-Similarly if you are using `\yii\jui\DatePicker` for a date field `created_on` you don't need to use the `beforeClone` and `afterCLone` as Datepicker doe not require any such pre or post processing on the source element, it requires to remove the `hasDatepicker` class from the element before initializing datepicker on a newly created element, see the code below
+Similarly if you are using `\yii\jui\DatePicker` for a date field `created_on` you don't need to use the `beforeClone` and `afterClone` as Datepicker does not require any such pre or post processing on the source element, it requires to remove the `hasDatepicker` class from the element before initializing datepicker on a newly created element, see the code below
 
 ```php
 'created_at' => [
