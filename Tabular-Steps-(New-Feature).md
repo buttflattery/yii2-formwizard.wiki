@@ -4,12 +4,15 @@ After the addition of the feature Tabular Steps when using `'type'=>'tabular'` y
 
 New Constants added are 
 
+```php
     const STEP_TYPE_DEFAULT='default';
     const STEP_TYPE_TABULAR='tabular';
+```
 
 
 While adding a new record you can have like below
 
+```php
     $addressModel = new Address();
 
     "steps"=>[
@@ -19,11 +22,11 @@ While adding a new record you can have like below
         'model'=> $addressModel
       ]
     ]
-
+```
 
 When in Edit Mode you can provide the multiple instances of `Address`
 
-
+```php
     //either using model directly
       $addressModel = Address::find()
           ->where(
@@ -41,6 +44,7 @@ When in Edit Mode you can provide the multiple instances of `Address`
           'model'=> $addressModel
       ]
     ]
+```
 
 ## Working with Thrid Party Widgets 
 
@@ -48,7 +52,7 @@ You would have noticed that when using any widget with the tabular steps when ad
 
 The approach used to cater with all such plugins is that `tabularEvents` are introduced for the fields inside the tabular steps, which can have any of the following events defined as `name=>callback` 
 
-```
+```php
 'tabularEvents'=>[
     "beforeClone"=>"function(event){}",
     "afterClone"=>"function(event){}",
@@ -66,7 +70,7 @@ Similary the `afterInsert` will have the newly generated row object and the `row
 
 So using the Address book example if i have an Address model
 
-```
+```sql
 +---------+--------------+------+-----+---------+----------------+
 | Field   | Type         | Null | Key | Default | Extra          |
 +---------+--------------+------+-----+---------+----------------+
@@ -79,7 +83,7 @@ So using the Address book example if i have an Address model
 
 and i want to use it inside the tabular step with the city field to be populated with select2 showing all the city names, so i can use the following code to initialize the tabular step for the formwizard.
 
-```
+```php
 echo FormWizard::widget([
     'steps' => [
         [
@@ -129,4 +133,30 @@ echo FormWizard::widget([
         ],
     ]
 ]);
+```
+
+Similary if you are using `\yii\jui\DatePicker` for a date field `created_on` you dont need to use the `beforeClone` and `afterCLone` as Datepicker doe not require any such pre or post processing on the source element, it requires to remove the `hasDatepicker` class from the element before initializing datepicker on a newly created element, see the code below
+
+```php
+'created_at' => [
+    'containerOptions' => [
+        'class' => 'form-group'
+    ],
+    'widget' => DatePicker::class,
+    'labelOptions' => [
+        'label' => false
+    ],
+    'options' => [
+        'options' => [
+            'class' => 'form-control'
+        ]
+    ],
+    'tabularEvents' => [
+        'afterInsert' => "function(event,params){
+            let element=$(this).find('.field-address-'+params.rowIndex+'-created_at > .hasDatepicker');
+            element.removeClass(\"hasDatepicker\");
+            element.datepicker({\"dateFormat\":\"M d, yy\"});
+        }"
+    ]
+],
 ```
