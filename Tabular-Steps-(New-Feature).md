@@ -119,7 +119,7 @@ echo FormWizard::widget([
                                 $.when(element.select2(dataKrajee)).done(initS2Loading(elementId, dataSelect2Options));
                             }",
                         "afterInsert" => "function(event,params){
-                                let selectElement = $(this).find('.field-shoottag-'+params.rowIndex+'-shoot_id > select');
+                                let selectElement = $(this).find('.field-address-'+params.rowIndex+'-city > select');
                                 let dataKrajee = eval(selectElement.data('krajee-select2'));
                                 selectElement.select2(dataKrajee);
                             }"
