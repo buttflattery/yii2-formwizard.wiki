@@ -16,6 +16,7 @@
 
 ### Advanced
 - [Customizing Form Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Customizing-form-fields)
+- [Configuring File Uploads](https://github.com/buttflattery/yii2-formwizard/wiki/Configuring-File-Uploads)
 - [Custom Field Order](https://github.com/buttflattery/yii2-formwizard/wiki/Custom-Field-Order)
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/Multiple-models-in-a-single-step)
