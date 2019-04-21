@@ -29,4 +29,4 @@
 - [Theme : Dots](https://github.com/buttflattery/yii2-formwizard/wiki/Theme-:-Dots)
 - [Theme : Material](https://github.com/buttflattery/yii2-formwizard/wiki/Theme-:-Material)
 - [Theme : Material Verticle](https://github.com/buttflattery/yii2-formwizard/wiki/Theme-:-Material-Verticle)
-- [Theme : Tags](https://github.com/buttflattery/yii2-formwizard/wiki/Theme-:-Material-Verticle)
+- [Theme : Tags](https://github.com/buttflattery/yii2-formwizard/wiki/Theme-Tags)
