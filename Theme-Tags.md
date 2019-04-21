@@ -1,3 +1,5 @@
+![](https://i.imgur.com/MA4yE8R.png)
+
 ```php
 echo FormWizard::widget([
     'theme' => FormWizard::THEME_TAGS,
