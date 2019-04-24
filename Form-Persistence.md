@@ -5,4 +5,4 @@ The local storage would be cleared as soon as you submit the form or click the f
 
 The restore functionality is able to restore the dynamically created rows for the Tabular steps and the values for their fields.
 
-Watch the [demo](https://yii2plugins.idowstech.com/formwizard/index#form-persistence)
+Watch [DEMO](https://yii2plugins.idowstech.com/formwizard/index#form-persistence)
