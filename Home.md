@@ -12,5 +12,5 @@ _Note: It uses limited features of the jquery plugin SmartWizard that suite the 
 
 ### External Libraries Used ###
 * [Smart Wizard](https://github.com/mstratman/jQuery-Smart-Wizard).
-* [jQuery v2.2.4](https://jquery.com/download/)
+* [jQuery v3.3.4](https://jquery.com/download/)
 * [Bootstrap v3.3.7](https://getbootstrap.com/docs/3.3/)
