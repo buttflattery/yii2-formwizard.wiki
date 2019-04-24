@@ -21,6 +21,8 @@
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/Multiple-models-in-a-single-step)
 - [Tabular Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-(New-Feature))
+- [Enable Preview Step]()
+- [Step Headings](https://github.com/buttflattery/yii2-formwizard/wiki/Group-Step-Fields-using-Heading)
 
 ## Theming
 
