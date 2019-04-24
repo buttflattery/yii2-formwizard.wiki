@@ -1,6 +1,6 @@
 Welcome to the yii2-formwizard wiki!
 
-# Yii2-FormWizard (v1.3)
+# Yii2-FormWizard (v1.4.0)
 
 ### What is this repository for? ###
 
