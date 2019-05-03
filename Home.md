@@ -14,3 +14,4 @@ _Note: It uses limited features of the jquery plugin SmartWizard that suite the 
 * [Smart Wizard](https://github.com/mstratman/jQuery-Smart-Wizard).
 * [jQuery >= v2.2.4](https://jquery.com/download/)
 * [Bootstrap v3.3.7](https://getbootstrap.com/docs/3.3/)
+* [Bootstrap v4.x](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
