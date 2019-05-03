@@ -4,7 +4,7 @@
 
 - [**Setup & Options**](https://github.com/buttflattery/yii2-formwizard/wiki/1.-Setup-&-Options)
 - [**About Bootstrap Version**](https://github.com/buttflattery/yii2-formwizard/wiki/About-Bootstrap-Version-Usage)
-- [**Features**]()
+- [**Features**](https://github.com/buttflattery/yii2-formwizard/wiki/Features)
 ## Usage
 
 ### Basic
