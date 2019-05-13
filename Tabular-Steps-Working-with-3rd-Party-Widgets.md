@@ -20,6 +20,8 @@ With that said `beforeClone` and `afterClone` are basically for processing the *
 
 Similarly the `afterInsert` will have the newly generated row object and the `rowIndex` inside the `params` json passed as the second parameter of the function `params.rowIndex`. Using `$(this)` inside the callback will refer to the new insert row.
 
+### Usage with `kartik\Select2` widget
+
 So using the Address book example if I have an Address model
 
 ```sql
@@ -86,6 +88,7 @@ echo FormWizard::widget([
     ]
 ]);
 ```
+### Usage with `yii\jui\DatePicker` widget
 
 Similarly if you are using `\yii\jui\DatePicker` for a date field `created_on` you don't need to use the `beforeClone` and `afterClone` as Datepicker does not require any such pre or post processing on the source element, it requires to remove the `hasDatepicker` class from the element before initializing datepicker on a newly created element, see the code below
 
