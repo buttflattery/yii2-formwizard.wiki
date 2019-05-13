@@ -20,10 +20,10 @@
 - [Custom Field Order](https://github.com/buttflattery/yii2-formwizard/wiki/Custom-Field-Order)
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/Multiple-models-in-a-single-step)
-- [Tabular Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-(New-Feature))
-- [Enable Preview Step](https://github.com/buttflattery/yii2-formwizard/wiki/Enable-Preview-Step)
-- [Group Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Group-Step-Fields-using-Heading)
-- [Enable Form Persistence](https://github.com/buttflattery/yii2-formwizard/wiki/Form-Persistence)
+- [Tabular Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-(New-Feature))-(New)
+- [Enable Preview Step](https://github.com/buttflattery/yii2-formwizard/wiki/Enable-Preview-Step)-(New)
+- [Group Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Group-Step-Fields-using-Heading)-(New)
+- [Enable Form Persistence](https://github.com/buttflattery/yii2-formwizard/wiki/Form-Persistence)-(New)
 
 ## Theming
 
