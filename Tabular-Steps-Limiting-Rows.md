@@ -4,8 +4,6 @@ You can use the `limitRows` option inside the main options for the step in combi
 
 ```php
 echo FormWizard::widget([
-    'enablePersistence' => true,
-    'theme' => FormWizard::THEME_ARROWS,
     'steps' => [
         [
             'title'=>'Redeem Coupons'
