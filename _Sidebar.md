@@ -22,7 +22,7 @@
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/Multiple-models-in-a-single-step)
 - [Tabular Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-(New-Feature))-(New)
   - [Working With Widgets](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-Working-with-3rd-Party-Widgets)
-  - [Limiting Rows]()
+  - [Limiting Rows](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-Limiting-Rows)
 - [Enable Preview Step](https://github.com/buttflattery/yii2-formwizard/wiki/Enable-Preview-Step)-(New)
 - [Group Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Group-Step-Fields-using-Heading)-(New)
 - [Enable Form Persistence](https://github.com/buttflattery/yii2-formwizard/wiki/Form-Persistence)-(New)
