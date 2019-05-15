@@ -21,7 +21,7 @@
 - [Single Model Across Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Single-Model-Across-Steps)
 - [Multiple models in a single step](https://github.com/buttflattery/yii2-formwizard/wiki/Multiple-models-in-a-single-step)
 - [Tabular Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-(New-Feature))-(New)
-  - [Working With Widgets](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-Working-with-3rd-Party-Widgets)
+  - [Working With Widgets](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps:-Working-with-3rd-Party-Widgets)
   - [Limiting Rows](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps:-Limiting-Rows)
 - [Enable Preview Step](https://github.com/buttflattery/yii2-formwizard/wiki/Enable-Preview-Step)-(New)
 - [Group Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Group-Step-Fields-using-Heading)-(New)
