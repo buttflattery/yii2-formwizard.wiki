@@ -1,5 +1,3 @@
-### Demos
-
 - [Minimal Options](https://yii2plugins.idowstech.com/formwizard/index#minimal-options)
 - [Add Custom Buttons](https://yii2plugins.idowstech.com/formwizard/index#add-custom-buttons)
 - [Custom Field Order](https://yii2plugins.idowstech.com/formwizard/index#custom-field-order)
