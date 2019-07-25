@@ -2,7 +2,7 @@
 
 ## Installation
 
-- [**Setup**](https://github.com/buttflattery/yii2-formwizard/wiki/1.-Setup-&-Options)
+- [**Setup**](https://github.com/buttflattery/yii2-formwizard/wiki/1.-Setup)
 - [**Available Options**](https://github.com/buttflattery/yii2-formwizard/wiki/Available-Options)
 - [**Demos**](https://github.com/buttflattery/yii2-formwizard/wiki/Demos)
 - [**About Bootstrap Version**](https://github.com/buttflattery/yii2-formwizard/wiki/About-Bootstrap-Version-Usage)
