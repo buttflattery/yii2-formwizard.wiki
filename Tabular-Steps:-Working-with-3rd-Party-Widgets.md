@@ -79,6 +79,25 @@ echo FormWizard::widget([
                         "afterInsert" => "function(event,params){
                                 let selectElement = $(this).find('.field-address-'+params.rowIndex+'-city > select');
                                 let dataKrajee = eval(selectElement.data('krajee-select2'));
+
+                                //update the dataset attribute to the
+                                if (typeof selectElement[0].dataset.select2Id !== 'undefined') {
+    
+                                    //get the old dataset which has the old id of the input the select2 is bind to 
+                                    let oldDataSelect2Id = selectElement[0].dataset.select2Id;
+    
+                                    //delete the old dataset
+                                    delete selectElement[0].dataset.select2Id;
+    
+                                    //add the new dataselect pointing to the new id of the cloned element
+                                    let newDataSelect2Id = oldDataSelect2Id.replace(
+                                          /\-([\d]+)\-/,
+                                          '-' + parseInt(params.rowIndex) + '-'
+                                    );
+
+                                    //add the new dataset with the new cloned input id 
+                                    selectElement[0].dataset.select2Id= newDataSelect2Id;
+                                }
                                 selectElement.select2(dataKrajee);
                             }"
                     ]
