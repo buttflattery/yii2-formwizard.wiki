@@ -7,6 +7,7 @@
 - [Single Model Across Steps](https://yii2plugins.omaraslam.com/formwizard/index#single-model-across-steps)
 - [Multiple Models Single Steps](https://yii2plugins.omaraslam.com/formwizard/index#multi-model-single-step)
 - [Tabular Steps](https://yii2plugins.omaraslam.com/formwizard/index#tabular-step)
+- [Enable Skip Step](https://yii2plugins.omaraslam.com/formwizard/skip-step)
 - [Enable Preview Step](https://yii2plugins.omaraslam.com/formwizard/index#preview-steps)
 - [Enable Form Persistence](https://yii2plugins.omaraslam.com/formwizard/index#form-persistence)
 - [Group Step Fields](https://yii2plugins.omaraslam.com/formwizard/index#group-fields)
