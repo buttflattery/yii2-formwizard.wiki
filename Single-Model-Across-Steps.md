@@ -1,6 +1,6 @@
 To use a single model across steps you can use the `disabled` and `only` options intelligently, make sure you are not using both of these options for the same step.
 
-```
+```php
 use buttflattery\formwizard\FormWizard;
 echo FormWizard::widget([
     'steps' => [
