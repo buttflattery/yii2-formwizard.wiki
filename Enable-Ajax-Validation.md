@@ -1,6 +1,6 @@
 Enable the Ajax validation by using the `'enableAjaxValidation'=>true,` for the `formOptions`
 
-```
+```php
 use buttflatteryormwizard\FormWizard;
 echo FormWizard::widget([
     'formOptions'=>[
@@ -27,7 +27,7 @@ echo FormWizard::widget([
 
 //controller code
 
-```
+```php
 public function actionIndex()
 {
     $shootModel = new \app\models\Shoots();
