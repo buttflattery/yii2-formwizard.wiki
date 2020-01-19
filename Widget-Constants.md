@@ -26,8 +26,3 @@
 - `FormWizard::THEME_MATERIAL` defaults to `'material'`.
 - `FormWizard::THEME_MATERIAL_V` defaults to `'material-v'`.
 - `FormWizard::THEME_TAGS` defaults to `'tags'`.
-
-### Who do I talk to?
-
-- buttflattery@gmail.com
-- yii2plugins@omaraslam.com
