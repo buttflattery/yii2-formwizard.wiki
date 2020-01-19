@@ -1,6 +1,6 @@
 You can disable the ActiveForm validation by passing the `enableClientValidation`  as `false` for the `formOptions`, you can use all supported options for the [ActiveForm](https://www.yiiframework.com/doc/api/2.0/yii-widgets-activeform)
 
-```
+```php
 use buttflattery\formwizard\FormWizard;
 echo FormWizard::widget([
     'formOptions'=>[
