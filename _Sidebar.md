@@ -29,6 +29,7 @@
 - [Enable Preview Step](https://github.com/buttflattery/yii2-formwizard/wiki/Enable-Preview-Step)-(New)
 - [Group Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Group-Step-Fields-using-Heading)-(New)
 - [Enable Form Persistence](https://github.com/buttflattery/yii2-formwizard/wiki/Form-Persistence)-(New)
+- [Enable Edit Mode](https://github.com/buttflattery/yii2-formwizard/wiki/Edit-Mode) - (Since v1.6.4)
 
 
 ## Theming
