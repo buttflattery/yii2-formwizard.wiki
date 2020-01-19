@@ -1,12 +1,12 @@
 You can customize the form fields by replacing the fields with the widgets OR change the layout to totally your desired layout, below are a few examples of customizing the fields like, 
 
 - disable a single field from showing
-- rendring a textarea field
-- rendring a simple dropdown
-- rendring radio button list 
-- Using a widget instead of a field, i.e DatePicker
+- rendering a text-area field
+- rendering a simple drop-down
+- rendering radio button list 
+- Using a widget instead of a field, i.e `DatePicker`
 
-```
+```php
 use buttflattery\formwizard\FormWizard;
 use yii\jui\DatePicker;
 echo FormWizard::widget([
