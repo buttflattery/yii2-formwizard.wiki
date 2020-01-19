@@ -1,6 +1,6 @@
 To use a multiple model across steps you can pass the array of models to the `model` option.
 
-```
+```php
 use buttflattery\formwizard\FormWizard;
 echo FormWizard::widget([
 'formOptions' => [
