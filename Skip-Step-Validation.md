@@ -6,7 +6,7 @@ With the introduction of the the new option `isSkippable` under the `steps` conf
 
 You just need to provide option as simple boolean `true` or `false` and the rest is done by the widget. You can use the option like below 
 
-```
+```php
 use buttflattery\formwizard\FormWizard;
 echo FormWizard::widget([
     'steps'=>[
