@@ -4,7 +4,7 @@ If you have edit mode enabled and all steps all empty, if you jump to last step 
 
 If you use the formWizard for adding and editing a simple way would be to pass a var which holds true in `actionUpdate()` and false in `actionCreate()` and pass to the view.
 
-```
+```php
 public function actionUpdate($id)
 {
     $model = $this->findModel($id);
@@ -14,7 +14,7 @@ public function actionUpdate($id)
 
 View 
 
-```
+```php
 echo FormWizard::widget([
     'wizardContainerId' => 'my-id',
     'editMode' => $editMode,
