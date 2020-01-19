@@ -9,7 +9,8 @@ The field order in the steps works in the following way.
 You can assign a custom field order for the step using the `fieldOrder` option under the `steps`. 
 
 ### Code sample
-```
+
+```php
 //View code
 use buttflattery\formwizard\FormWizard;
 echo FormWizard::widget([
