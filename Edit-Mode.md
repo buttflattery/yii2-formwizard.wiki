@@ -8,7 +8,7 @@ If you use the formWizard for adding and editing a simple way would be to pass a
 public function actionUpdate($id)
 {
     $model = $this->findModel($id);
-    return $this->render('update', ['editMode' => false, 'model' => $model]);
+    return $this->render('update', ['editMode' => true, 'model' => $model]);
 }
 ```
 
