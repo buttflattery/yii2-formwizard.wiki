@@ -4,6 +4,7 @@ When enabled using the `"enablePreview"=>true` in the main options of the form w
 
 You can customize the preview steps elements using the following properties
 
+- `previewEmptyText (string)` : Text used for showing the value for the empty inputs, default is `NA`.
 - `classListGroup (string)` : Css class for the list group defaults to `'list-group'`.
 - `classListGroupHeading (string)` : Css class for the list group heading element, defaults to `'list-group-heading'`.
 - `classListGroupItem (string)` : Css class for the list group item, defaults to `'list-group-item-success'`.
