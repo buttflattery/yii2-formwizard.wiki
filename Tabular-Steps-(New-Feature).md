@@ -47,5 +47,5 @@ When in Edit Mode you can provide the multiple instances of `Address`
 ```
 
 - # [**Working with 3rd Party Widgets**](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps:-Working-with-3rd-Party-Widgets)
-
 - # [**Limiting Rows**](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps:-Limiting-Rows)
+- # [**Dependent Inputs**](https://github.com/buttflattery/yii2-formwizard/wiki/Dependent-Inputs)
