@@ -25,6 +25,7 @@
 - [Tabular Steps](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps-(New-Feature))-(New)
   - [Working With Widgets](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps:-Working-with-3rd-Party-Widgets)
   - [Limiting Rows](https://github.com/buttflattery/yii2-formwizard/wiki/Tabular-Steps:-Limiting-Rows)
+  - [Dependent Inputs](https://github.com/buttflattery/yii2-formwizard/wiki/Dependent-Inputs) Since v1.7.2
 - [Skip-able Step](https://github.com/buttflattery/yii2-formwizard/wiki/Skip-Step-Validation)-(Since v1.5.0)
 - [Enable Preview Step](https://github.com/buttflattery/yii2-formwizard/wiki/Enable-Preview-Step)-(New)
 - [Group Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Group-Step-Fields-using-Heading)-(New)
