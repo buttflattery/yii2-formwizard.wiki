@@ -1,22 +1,22 @@
-# Table of Contents
+## Table of Contents
 
-## Installation
+### Installation
 
 - [**Setup**](https://github.com/buttflattery/yii2-formwizard/wiki/1.-Setup)
 - [**Available Options**](https://github.com/buttflattery/yii2-formwizard/wiki/Available-Options)
 - [**Demos**](https://github.com/buttflattery/yii2-formwizard/wiki/Demos)
 - [**About Bootstrap Version**](https://github.com/buttflattery/yii2-formwizard/wiki/About-Bootstrap-Version-Usage)
 - [**Features**](https://github.com/buttflattery/yii2-formwizard/wiki/Features)
-## Usage
+### Usage
 
-### Basic
+#### Basic
 - [Get Running with Minimal Options](https://github.com/buttflattery/yii2-formwizard/wiki/Minimal-Options)
 - [Disable ActiveForm Validation](https://github.com/buttflattery/yii2-formwizard/wiki/Disable-ActiveForm-Validation)
 - [Enable Ajax Validation](https://github.com/buttflattery/yii2-formwizard/wiki/Enable-Ajax-Validation)
 - [Add Custom Buttons](https://github.com/buttflattery/yii2-formwizard/wiki/Add-Custom-Buttons)
 - [Widget Constants](https://github.com/buttflattery/yii2-formwizard/wiki/Widget-Constants)
 
-### Advanced
+#### Advanced
 - [Customizing Form Fields](https://github.com/buttflattery/yii2-formwizard/wiki/Customizing-form-fields)
 - [Configuring File Uploads](https://github.com/buttflattery/yii2-formwizard/wiki/Configuring-File-Uploads)
 - [Custom Field Order](https://github.com/buttflattery/yii2-formwizard/wiki/Custom-Field-Order)
@@ -33,7 +33,7 @@
 - [Enable Edit Mode](https://github.com/buttflattery/yii2-formwizard/wiki/Edit-Mode) - (Since v1.6.4)
 
 
-## Theming
+### Theming
 
 - [Theme : Arrows](https://github.com/buttflattery/yii2-formwizard/wiki/Theme-:-Arrows)
 - [Theme : Circles](https://github.com/buttflattery/yii2-formwizard/wiki/Theme-:-Circles)
